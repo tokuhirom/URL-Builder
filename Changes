@@ -2,6 +2,8 @@ Revision history for Perl extension URL-Builder
 
 {{$NEXT}}
 
+    - Require perl 5.024 or later (the current Perl toolchain minimum).
+
 0.06 2014-04-30T05:34:20Z
 
     - requires WWW::Form::UrlEncoded 0.19 and fixed test
