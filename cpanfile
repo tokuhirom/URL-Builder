@@ -1,4 +1,4 @@
-requires 'perl', '5.008001';
+requires 'perl', '5.024';
 requires 'WWW::Form::UrlEncoded', '0.19';
 
 on 'test' => sub {
